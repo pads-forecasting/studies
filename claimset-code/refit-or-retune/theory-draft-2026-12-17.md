@@ -101,3 +101,7 @@ Notation rules: Greek = true/population, Latin = estimated; hats allowed on mu, 
 - C7.1 Estimation part of the cost of a switch. Under re-estimating the estimation part of (4.1) is V(v^{(a)}_t)/m_{t-1}; re-tuning changes it by (7.6) V(v^{(b)}_t) + V(v^{(a)}_t) - 2 c^{(ab)} sqrt(V V) = (1/n)E||v^{(b)}_t - v^{(a)}_t||^2 >= 0. Equal variances: 2V(1 - c^{(ab)}) (replaces "2V" in the readings of C6.1, C6.4, C6.5).
 - Condition 3 (small change in model (a)'s misspecification error) is not a theorem: it stays the condition of C6.3; exact in two cases (no dynamics, inputs known in advance; model responds to news as the true structure does). Nordhaus (1987) for revisions of the true structure.
 - Clarifications ("what it means") agreed for P1, P2, Lemma 1, P4, P6, P7, C7.1, Lemma 2, C6.1-C6.5: go into claim summaries; the argued parts become interpretive claims with argument support (second draft, after the proofs have verdicts), resting only on what a recommendation uses.
+
+## Decision 2026-12-17 15:31 (Ivan: "Yes to (1)")
+
+The equal cases become corollaries at the claim level: Corollary 2.1 = equation (2.2) (same MSE), depends on Proposition 2; Corollary 4.1 = equation (4.2) (equal estimation variances), depends on Proposition 4. In the lab H3 and H6 stay single statements holding both; evidence per claim: (2.2) from RN4, (4.2) from RN8.2, (4.1) from RN8.1. Proof files restructured accordingly, no change to the mathematics.

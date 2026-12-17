@@ -1,8 +1,8 @@
-# Proposition 2: distance between the point forecasts of two models
+# Proposition 2 and Corollary 2.1: distance between the point forecasts of two models
 
-Lab record: plan PL2, statement H3. Definitions are cited by their terms in the record: TM2 point forecast, TM3 mean squared error, TM4 population structure of a model, TM5 decomposition of the observation. Equation (1.1) is that of Proposition 1 (H1).
+Lab record: plan PL2, statement H3, which holds both the proposition and the corollary. Definitions are cited by their terms in the record: TM2 point forecast, TM3 mean squared error, TM4 population structure of a model, TM5 decomposition of the observation. Equation (1.1) is that of Proposition 1 (H1).
 
-## Statement
+## Proposition 2
 
 For two models $(a)$ and $(b)$ at the same origin, let $\big(s^{(a)}\big)^2=\frac1n\big(\boldsymbol\xi^{(a)}_{t+h|t}+\boldsymbol v^{(a)}_{t+h|t}\big)'\big(\boldsymbol\xi^{(a)}_{t+h|t}+\boldsymbol v^{(a)}_{t+h|t}\big)$ be the second term of (1.1), and likewise $\big(s^{(b)}\big)^2$. The mean squared distance between their point forecasts is
 
@@ -12,9 +12,7 @@ where
 
 $$\kappa^{(ab)}=\frac{\frac1n\big(\boldsymbol\xi^{(a)}_{t+h|t}+\boldsymbol v^{(a)}_{t+h|t}\big)'\big(\boldsymbol\xi^{(b)}_{t+h|t}+\boldsymbol v^{(b)}_{t+h|t}\big)}{s^{(a)}s^{(b)}}\in[-1,1]$$
 
-is the uncentred correlation across series between the errors of the two models. If the two models have the same MSE (1.1), then $s^{(a)}=s^{(b)}=s$ and the distance is
-
-$$2s^2\big(1-\kappa^{(ab)}\big). \tag{2.2}$$
+is the uncentred correlation across series between the errors of the two models.
 
 The same holds for the population structures $\boldsymbol\mu^{(a)}_{t+h|t}$ and $\boldsymbol\mu^{(b)}_{t+h|t}$, with $\boldsymbol\xi$ in place of $\boldsymbol\xi+\boldsymbol v$ throughout. Equation (2.1) is the law of cosines, applied to the errors of the two models.
 
@@ -32,9 +30,15 @@ $$-\frac2n\big(\boldsymbol\xi^{(a)}+\boldsymbol v^{(a)}\big)'\big(\boldsymbol\xi
 
 **Step 3.** By the definition of $\kappa^{(ab)}$, the third term equals $-2\kappa^{(ab)}s^{(a)}s^{(b)}$, which gives (2.1). The Cauchy–Schwarz inequality gives $\kappa^{(ab)}\in[-1,1]$.
 
-**Step 4.** By (1.1), the MSE of each model is the same noise term plus $\big(s^{(a)}\big)^2$ or $\big(s^{(b)}\big)^2$. Equal MSEs therefore mean $s^{(a)}=s^{(b)}=s$, and (2.1) becomes $s^2+s^2-2\kappa^{(ab)}s^2$, which is (2.2).
+**Step 4.** For the population structures, the decomposition of the observation (TM5) gives $\boldsymbol\mu^{(a)}=\boldsymbol\mu-\boldsymbol\xi^{(a)}$, and Steps 1 to 3 apply with $\boldsymbol\xi$ in place of $\boldsymbol\xi+\boldsymbol v$. $\square$
 
-**Step 5.** For the population structures, the decomposition of the observation (TM5) gives $\boldsymbol\mu^{(a)}=\boldsymbol\mu-\boldsymbol\xi^{(a)}$, and Steps 1 to 3 apply with $\boldsymbol\xi$ in place of $\boldsymbol\xi+\boldsymbol v$. $\square$
+## Corollary 2.1: models with the same MSE
+
+If the two models have the same MSE (1.1), then $s^{(a)}=s^{(b)}=s$ and the distance (2.1) is
+
+$$2s^2\big(1-\kappa^{(ab)}\big). \tag{2.2}$$
+
+**Proof.** By (1.1), the MSE of each model is the same noise term plus $\big(s^{(a)}\big)^2$ or $\big(s^{(b)}\big)^2$. Equal MSEs therefore mean $s^{(a)}=s^{(b)}=s$, and (2.1) becomes $s^2+s^2-2\kappa^{(ab)}s^2$, which is (2.2). $\square$
 
 ## Example
 
