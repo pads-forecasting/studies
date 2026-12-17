@@ -1,0 +1,12 @@
+variable,value,unit,interval,uncertainty,conditions
+largest absolute difference between the revision error and the change in the misspecification and estimation errors,0.0,,,,"{""arithmetic"":""exact fractions"",""examples"":500}"
+largest absolute difference between the two sides of equation (3.1),0.0,,,,"{""arithmetic"":""exact fractions"",""examples"":500}"
+largest absolute difference between the two sides of equation (3.2),0.0,,,,"{""arithmetic"":""exact fractions"",""examples"":500}"
+MSR divided by m in the illustration of Lemma 1,0.0,,,,"{""c"":0.0}"
+MSRE divided by m in the illustration of Lemma 1,1.0,,,,"{""c"":0.0}"
+MSR divided by m in the illustration of Lemma 1,0.25,,,,"{""c"":0.5}"
+MSRE divided by m in the illustration of Lemma 1,0.25,,,,"{""c"":0.5}"
+MSR divided by m in the illustration of Lemma 1,1.0,,,,"{""c"":1.0}"
+MSRE divided by m in the illustration of Lemma 1,0.0,,,,"{""c"":1.0}"
+MSR divided by m in the illustration of Lemma 1,4.0,,,,"{""c"":2.0}"
+MSRE divided by m in the illustration of Lemma 1,1.0,,,,"{""c"":2.0}"
