@@ -105,3 +105,7 @@ Notation rules: Greek = true/population, Latin = estimated; hats allowed on mu, 
 ## Decision 2026-12-17 15:31 (Ivan: "Yes to (1)")
 
 The equal cases become corollaries at the claim level: Corollary 2.1 = equation (2.2) (same MSE), depends on Proposition 2; Corollary 4.1 = equation (4.2) (equal estimation variances), depends on Proposition 4. In the lab H3 and H6 stay single statements holding both; evidence per claim: (2.2) from RN4, (4.2) from RN8.2, (4.1) from RN8.1. Proof files restructured accordingly, no change to the mathematics.
+
+## Decision 2026-12-17 15:47 (Ivan: "Confirmed and agreed, and approved")
+
+Corollary 6.5 keeps its remark: kappa^{(ab)} is defined when xi^{(a)}'xi^{(a)} > 0; if it is zero both models are correctly specified at origin t and the gap is zero. In the claimset Corollary 6.5 depends on Corollary 2.1 (population structures). Proposition 6 was proved through (4.1) and (3.2), not through Lemma 2.
