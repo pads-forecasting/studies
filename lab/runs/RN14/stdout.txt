@@ -1,0 +1,10 @@
+0.0 | Corollary 6.1: largest absolute difference between the change in expected MSE and the difference in misspecification
+0.0 | Corollary 6.1: largest absolute difference between the estimation part of the change in expected MSRE and equation (6.4)
+0.0 | Corollary 6.2: largest absolute difference between the change in expected MSRE and equation (6.2)
+0.0 | Corollary 6.3: largest absolute difference between the change in expected MSRE and the gap plus equation (6.3)
+0.0 | Corollary 6.4: largest absolute difference between the change in expected MSE and the difference in estimation variance
+0.0 | Corollary 6.4: largest absolute difference between the change in expected MSRE and equation (6.3)
+0.0 | Corollary 6.5: largest absolute change in expected MSE
+0.0 | Corollary 6.5: largest absolute difference between the two sides of equation (6.5)
+0.0 | Corollary 6.5: examples in which kappa lies outside [-1, 1]
+0.0 | largest departure from a corollary's own condition in the examples built for it
