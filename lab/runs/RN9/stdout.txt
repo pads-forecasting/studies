@@ -1,0 +1,26 @@
+[
+ {
+  "variable": "largest absolute difference between the two sides of equation (L2.1)",
+  "value": 0.0,
+  "conditions": {
+   "examples": 1000,
+   "arithmetic": "exact fractions"
+  }
+ },
+ {
+  "variable": "largest absolute difference between the two sides of equation (L2.2)",
+  "value": 0.0,
+  "conditions": {
+   "examples": 1000,
+   "arithmetic": "exact fractions"
+  }
+ },
+ {
+  "variable": "largest absolute difference between the two sides of equation (L2.3)",
+  "value": 0.0,
+  "conditions": {
+   "examples": 1000,
+   "arithmetic": "exact fractions"
+  }
+ }
+]
