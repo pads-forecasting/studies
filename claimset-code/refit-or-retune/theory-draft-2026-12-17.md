@@ -113,3 +113,10 @@ Corollary 6.5 keeps its remark: kappa^{(ab)} is defined when xi^{(a)}'xi^{(a)} >
 ## Decision 2026-12-17 15:52 (Ivan: "The equations should be numbered sequentially.")
 
 Proposition 7 renumbered in order of appearance: (7.1) c^{(ab)} (was 7.2); (7.2) V(v^{(a)}_{t-1}) = (m_t/m_{t-1}) V(v^{(a)}_t) (was unnumbered, then 7.1); (7.3) to (7.6) unchanged. The results of runs RN15 and RN16 use the earlier numbers: their "equation (7.1)" is now (7.2).
+
+## Q1 and Q2: re-estimating against refitting (started 2026-12-17 17:00)
+
+- All eight plans decided 15:53; H1-H18 supported with Ivan's checks CK1-CK18.
+- Definition (point forecast of a refitted model), agreed 17:44 ("Yes. Let's do it, one at a time."): tilde mu^{(a)}_{t+h|t} = point forecasts of model (a) from the information up to origin t with the parameter estimates of origin t-k, k >= 1 (k not shown in the notation). Errors tilde xi^{(a)}_{t+h|t} (not random) and tilde v^{(a)}_{t+h|t} (expectation zero over parameter uncertainty): y = tilde mu + tilde v + tilde xi + eta. Tilde on a Greek mu replaces the hat; no symbol for the population structure of the refitted model.
+- Plan of results (Ivan agreed): (1) general proposition for Q1 and Q2, letting both errors differ; (2) corollaries: same population structure (tilde xi = xi_{t+h|t}); estimation error carried over (tilde v = v_{t+h|t-k}), which is Ivan's simple form y = tilde mu + v_{t+h|t-1} + xi_{t+h|t} + eta; (3) with Proposition 7: age-k estimates cost (k/m_{t-k}) V(v_t) in expected MSE, no estimation part in expected MSRE under refitting. Candidate theory behind Spiliotis & Petropoulos (2024), paper not yet read: conjecture.
+- Ivan's reason for the general form: assuming both special cases "closes the potentially useful propositions on when to re-estimate".
