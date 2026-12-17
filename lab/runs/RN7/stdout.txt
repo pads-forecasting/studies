@@ -1,0 +1,26 @@
+[
+ {
+  "variable": "largest absolute difference between the two sides of equation (4.1)",
+  "value": 0.0,
+  "conditions": {
+   "examples": 1000,
+   "arithmetic": "exact fractions"
+  }
+ },
+ {
+  "variable": "largest absolute difference between the second part of equation (4.1) and equation (4.2), with equal variances",
+  "value": 0.0,
+  "conditions": {
+   "examples": 500,
+   "arithmetic": "exact fractions"
+  }
+ },
+ {
+  "variable": "examples in which the persistence lies outside [-1, 1]",
+  "value": 0.0,
+  "conditions": {
+   "examples": 1000,
+   "arithmetic": "exact fractions"
+  }
+ }
+]
