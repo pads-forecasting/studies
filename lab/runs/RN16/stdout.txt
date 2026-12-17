@@ -1,0 +1,8 @@
+0.0 | largest absolute difference between the two sides of equation (7.1), each multiplied by the number of observations at origin t-1
+0.0 | largest departure from equation (7.3), checked in squares
+0.0 | largest absolute difference between the cross moments that equation (7.4) makes equal
+0.0 | Corollary 7.1: largest absolute difference between the estimation part under re-estimating and the estimation variance divided by the number of observations at origin t-1
+0.0 | Corollary 7.1: largest absolute difference between the change in the estimation part under re-tuning and the left-hand side of equation (7.6)
+0.0 | Corollary 7.1: largest absolute difference between the two sides of equation (7.6)
+0.0 | examples in which the correlation c lies outside [-1, 1]
+0.0 | Corollary 7.1: examples in which equation (7.6) is negative
