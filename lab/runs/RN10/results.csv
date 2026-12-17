@@ -1,0 +1,4 @@
+variable,value,unit,interval,uncertainty,conditions
+largest absolute difference between the two sides of equation (L2.1),0.0,,,,"{""arithmetic"":""exact fractions"",""examples"":1000}"
+largest absolute difference between the two sides of equation (L2.2),0.0,,,,"{""arithmetic"":""exact fractions"",""examples"":1000}"
+largest absolute difference between the two sides of equation (L2.3),0.0,,,,"{""arithmetic"":""exact fractions"",""examples"":1000}"
