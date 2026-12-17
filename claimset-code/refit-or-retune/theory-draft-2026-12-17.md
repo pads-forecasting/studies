@@ -109,3 +109,7 @@ The equal cases become corollaries at the claim level: Corollary 2.1 = equation 
 ## Decision 2026-12-17 15:47 (Ivan: "Confirmed and agreed, and approved")
 
 Corollary 6.5 keeps its remark: kappa^{(ab)} is defined when xi^{(a)}'xi^{(a)} > 0; if it is zero both models are correctly specified at origin t and the gap is zero. In the claimset Corollary 6.5 depends on Corollary 2.1 (population structures). Proposition 6 was proved through (4.1) and (3.2), not through Lemma 2.
+
+## Decision 2026-12-17 15:52 (Ivan: "The equations should be numbered sequentially.")
+
+Proposition 7 renumbered in order of appearance: (7.1) c^{(ab)} (was 7.2); (7.2) V(v^{(a)}_{t-1}) = (m_t/m_{t-1}) V(v^{(a)}_t) (was unnumbered, then 7.1); (7.3) to (7.6) unchanged. The results of runs RN15 and RN16 use the earlier numbers: their "equation (7.1)" is now (7.2).

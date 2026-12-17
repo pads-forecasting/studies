@@ -6,7 +6,7 @@ zero, independently across observations. The estimation errors are the averages 
 contributions over m_{t-1} and m_t = m_{t-1} + 1 observations, and all moments are computed
 exactly over every combination of outcomes. Correlations involve square roots, so (7.3) is
 checked as cross^2 * m_t = m_{t-1} * V * V with a positive cross moment, and (7.4) as the
-equality of the two cross moments it implies together with (7.1). It is a check of the algebra
+equality of the two cross moments it implies together with (7.2). It is a check of the algebra
 on examples, not a proof.
 """
 import itertools, json, os, random, shutil
@@ -35,7 +35,7 @@ def example(rng):
     Va1, Va0, Vb1 = mom["Va1"], mom["Va0"], mom["Vb1"]
     d71 = abs(Va0 * m0 - Va1 * m1)
     d73 = abs(mom["aa"] ** 2 * m1 - m0 * Va1 * Va0) + (0 if mom["aa"] > 0 or Va1 == 0 else 1)
-    d74 = abs(mom["ab10"] - mom["ab11"])                 # with (7.1), this is rho_ab = sqrt(m0/m1) * c
+    d74 = abs(mom["ab10"] - mom["ab11"])                 # with (7.2), this is rho_ab = sqrt(m0/m1) * c
     c_out = mom["ab11"] ** 2 > Va1 * Vb1
     est_aa = Va1 + Va0 - 2 * mom["aa"]                   # estimation part of (4.1), model (a) at both origins
     est_ab = Vb1 + Va0 - 2 * mom["ab10"]                 # the same under a switch to (b)
@@ -52,7 +52,7 @@ def main():
         d, c, g = example(rng)
         m = [max(a, b) for a, b in zip(m, d)]; out += c; neg += g
     cond = {"examples": N, "arithmetic": "exact fractions"}
-    names = ["largest absolute difference between the two sides of equation (7.1), each multiplied by the number of observations at origin t-1",
+    names = ["largest absolute difference between the two sides of equation (7.2), each multiplied by the number of observations at origin t-1",
              "largest departure from equation (7.3), checked in squares",
              "largest absolute difference between the cross moments that equation (7.4) makes equal",
              "Corollary 7.1: largest absolute difference between the estimation part under re-estimating and the estimation variance divided by the number of observations at origin t-1",

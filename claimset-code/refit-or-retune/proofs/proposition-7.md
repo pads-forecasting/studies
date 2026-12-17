@@ -1,6 +1,6 @@
 # Proposition 7 and Corollary 7.1: persistence under re-estimating and re-tuning
 
-Lab record: plan PL8, statements H17 (Proposition 7) and H18 (Corollary 7.1). Definitions are cited by their terms in the record: TM9 estimation variance and persistence, TM11 estimation error that averages over observations. Equation (4.1) is that of Proposition 4 (H6), and (6.3) that of Proposition 6 (H8).
+Lab record: plan PL8, statements H17 (Proposition 7) and H18 (Corollary 7.2). Definitions are cited by their terms in the record: TM9 estimation variance and persistence, TM11 estimation error that averages over observations. Equation (4.1) is that of Proposition 4 (H6), and (6.3) that of Proposition 6 (H8).
 
 ## Proposition 7
 
@@ -35,7 +35,7 @@ The cross moment depends only on the larger of the two numbers of observations.
 
 $$\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)=\frac{q^{(aa)}}{m_t},\qquad\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)=\frac{q^{(aa)}}{m_{t-1}}.$$
 
-Dividing the second by the first gives $m_t/m_{t-1}$, which is (7.1).
+Dividing the second by the first gives $m_t/m_{t-1}$, which is (7.2).
 
 **Step 3.** The numerator of $\rho^{(aa)}_{t+h}$ (TM9), divided by $n$, is the cross moment of the estimation errors of model $(a)$ from $m_{t-1}$ and from $m_t$ observations. By (7.5) with $k=m_{t-1}$ and $l=m_t$ it is $q^{(aa)}/m_t$. Dividing by the square root of the product of the two variances of Step 2,
 
@@ -43,7 +43,7 @@ $$\rho^{(aa)}_{t+h}=\frac{q^{(aa)}/m_t}{\sqrt{\dfrac{q^{(aa)}}{m_t}\cdot\dfrac{q
 
 which is (7.3).
 
-**Step 4.** In (7.2), divided by $n$ in the numerator and the denominator, both errors come from $m_t$ observations. By (7.5) the numerator is $q^{(ab)}/m_t$ and the two variances are $q^{(aa)}/m_t$ and $q^{(bb)}/m_t$, so
+**Step 4.** In (7.1), divided by $n$ in the numerator and the denominator, both errors come from $m_t$ observations. By (7.5) the numerator is $q^{(ab)}/m_t$ and the two variances are $q^{(aa)}/m_t$ and $q^{(bb)}/m_t$, so
 
 $$c^{(ab)}=\frac{q^{(ab)}}{\sqrt{q^{(aa)}q^{(bb)}}}.$$
 
@@ -69,7 +69,7 @@ $$\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)+\mathrm V\big(\boldsymbol v^{(a
 
 $$\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)+\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)-2\rho^{(aa)}_{t+h}\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)}.$$
 
-By (7.1), the square root is $\sqrt{m_t/m_{t-1}}\;\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)$, and multiplying it by $\rho^{(aa)}_{t+h}$ from (7.3) gives $\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)$. Substituting this and (7.1),
+By (7.2), the square root is $\sqrt{m_t/m_{t-1}}\;\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)$, and multiplying it by $\rho^{(aa)}_{t+h}$ from (7.3) gives $\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)$. Substituting this and (7.2),
 
 $$\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)+\frac{m_t}{m_{t-1}}\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)-2\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)=\frac{m_t-m_{t-1}}{m_{t-1}}\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)=\frac1{m_{t-1}}\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big),$$
 
@@ -79,10 +79,10 @@ because $m_t-m_{t-1}=1$.
 
 $$\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)-\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)-2\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)}\left(\rho^{(ab)}_{t+h}\sqrt{\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)}-\rho^{(aa)}_{t+h}\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}\right).$$
 
-By (7.1), $\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)}=\sqrt{m_t/m_{t-1}}\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}$. Multiplying it by $\rho^{(ab)}_{t+h}$ from (7.4) gives $c^{(ab)}\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}$, and by $\rho^{(aa)}_{t+h}$ from (7.3) gives $\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}$. Substituting both,
+By (7.2), $\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)}=\sqrt{m_t/m_{t-1}}\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}$. Multiplying it by $\rho^{(ab)}_{t+h}$ from (7.4) gives $c^{(ab)}\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}$, and by $\rho^{(aa)}_{t+h}$ from (7.3) gives $\sqrt{\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}$. Substituting both,
 
 $$\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)-\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)-2c^{(ab)}\sqrt{\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)}+2\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big),$$
 
 and collecting the second and the last terms gives the left-hand side of (7.6).
 
-**Step 3.** Expanding the product on the right-hand side of (7.6) and taking the expectation gives $\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)+\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)-\frac2n\mathrm E\big(\boldsymbol v^{(a)\prime}_{t+h|t}\boldsymbol v^{(b)}_{t+h|t}\big)$ by the definition of the estimation variance (TM9). By (7.2), the last expectation divided by $n$ is $c^{(ab)}$ times the square root of the product of the two variances. The two sides of (7.6) are therefore equal, and the right-hand side is the expectation of a sum of squares, so it is not negative. $\square$
+**Step 3.** Expanding the product on the right-hand side of (7.6) and taking the expectation gives $\mathrm V\big(\boldsymbol v^{(b)}_{t+h|t}\big)+\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big)-\frac2n\mathrm E\big(\boldsymbol v^{(a)\prime}_{t+h|t}\boldsymbol v^{(b)}_{t+h|t}\big)$ by the definition of the estimation variance (TM9). By (7.1), the last expectation divided by $n$ is $c^{(ab)}$ times the square root of the product of the two variances. The two sides of (7.6) are therefore equal, and the right-hand side is the expectation of a sum of squares, so it is not negative. $\square$
