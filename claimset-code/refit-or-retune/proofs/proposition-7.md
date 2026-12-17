@@ -6,12 +6,12 @@ Lab record: plan PL8, statements H17 (Proposition 7) and H18 (Corollary 7.2). De
 
 Suppose the estimation errors of models $(a)$ and $(b)$ average over observations (TM11), with $m_t=m_{t-1}+1$ observations at origin $t$. Let
 
-$$c^{(ab)}=\frac{\mathrm E\big(\boldsymbol v^{(a)\prime}_{t+h|t}\boldsymbol v^{(b)}_{t+h|t}\big)}{\sqrt{\mathrm E\big(\boldsymbol v^{(a)\prime}_{t+h|t}\boldsymbol v^{(a)}_{t+h|t}\big)\mathrm E\big(\boldsymbol v^{(b)\prime}_{t+h|t}\boldsymbol v^{(b)}_{t+h|t}\big)}} \tag{7.2}$$
+$$c^{(ab)}=\frac{\mathrm E\big(\boldsymbol v^{(a)\prime}_{t+h|t}\boldsymbol v^{(b)}_{t+h|t}\big)}{\sqrt{\mathrm E\big(\boldsymbol v^{(a)\prime}_{t+h|t}\boldsymbol v^{(a)}_{t+h|t}\big)\mathrm E\big(\boldsymbol v^{(b)\prime}_{t+h|t}\boldsymbol v^{(b)}_{t+h|t}\big)}} \tag{7.1}$$
 
 be the correlation, pooled across series, between their estimation errors at origin $t$. Then:
 
 1. The estimation variance falls with the extra observation:
-$$\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)=\frac{m_t}{m_{t-1}}\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big). \tag{7.1}$$
+$$\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t-1}\big)=\frac{m_t}{m_{t-1}}\mathrm V\big(\boldsymbol v^{(a)}_{t+h|t}\big). \tag{7.2}$$
 2. The persistence under re-estimating is
 $$\rho^{(aa)}_{t+h}=\sqrt{\frac{m_{t-1}}{m_t}}. \tag{7.3}$$
 3. The persistence under re-tuning that switches from model $(a)$ to model $(b)$ is
